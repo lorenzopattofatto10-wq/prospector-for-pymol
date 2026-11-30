@@ -394,6 +394,12 @@ It writes `dist/prospector.zip` (with the licence and this README inside).
   Printable PDFs: [student sheet](docs/worksheets/haemoglobin-student.pdf),
   [teacher notes](docs/worksheets/haemoglobin-teacher.pdf).
 
+### Learn more about a structure
+
+- [Proteopedia](https://proteopedia.org) - a free 3D encyclopedia of proteins and
+  other molecules. Most PDB entries have a page there, with the structure in 3D
+  next to a written explanation, so it is a good next step after `grab`.
+
 Want to help, report a problem or add a worksheet? See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Data sources and credits
