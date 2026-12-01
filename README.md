@@ -1,6 +1,9 @@
 # Prospector for PyMOL
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24355535.svg)](https://doi.org/10.5281/zenodo.24355535)
+[![Contact](https://img.shields.io/badge/contact-lorepatto%40outlook.it-blue)](mailto:lorepatto@outlook.it)
+
+**Contact:** [lorepatto@outlook.it](mailto:lorepatto@outlook.it) - questions and feedback are welcome.
 
 A PyMOL plugin for working with protein structures - and small molecules - by name. You type what you
 want in plain words or short commands; Prospector finds the structure, shows
@@ -16,9 +19,6 @@ PyMOL> ask where does the heme bind
 PyMOL. It uses fixed rules and public databases: no account or key is needed
 and the same input always gives the same answer. An AI model can optionally be
 added for the sentences the rules do not understand (see below).
-
-**Contact:** [lorepatto@outlook.it](mailto:lorepatto@outlook.it) - questions and
-feedback are welcome (more on the [contact page](CONTACT.md)).
 
 ## Install
 
