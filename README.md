@@ -17,6 +17,9 @@ PyMOL. It uses fixed rules and public databases: no account or key is needed
 and the same input always gives the same answer. An AI model can optionally be
 added for the sentences the rules do not understand (see below).
 
+**Contact:** [lorepatto@outlook.it](mailto:lorepatto@outlook.it) - questions and
+feedback are welcome (more on the [contact page](CONTACT.md)).
+
 ## Install
 
 1. In PyMOL: **Plugin → Plugin Manager → Installed Plugins**, and uninstall any

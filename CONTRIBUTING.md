@@ -8,6 +8,8 @@ especially valuable.
 
 Open an issue: https://github.com/lorenzopattofatto10-wq/prospector-for-pymol/issues
 
+Or write to lorepatto@outlook.it (see [CONTACT.md](CONTACT.md)).
+
 Please include:
 
 - your PyMOL version (shown when PyMOL starts) and operating system;
