@@ -212,3 +212,10 @@ it used, so you can learn to write them yourself.
 - `features haemoglobin` – colours the known sites and disease variants
 - `scout haemoglobin histidines` – every histidine in the molecule
 - `explain B/92` – the iron-holding histidine of the beta chain
+
+## How to cite
+
+Pattofatto, L. (2026). *Prospector for PyMOL* [Computer software]. Zenodo.
+https://doi.org/10.5281/zenodo.24629810
+
+This worksheet is shared under CC BY 4.0: you may reuse and adapt it, with credit.

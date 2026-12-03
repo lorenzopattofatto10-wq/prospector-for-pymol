@@ -116,3 +116,10 @@ students type `grab 1A3N` so the numbers match.
 - Explain in three sentences why a single surface mutation can cause a disease.
 - Predict what `whatif haemoglobin B/6 K` (Hb C) changes, then check it.
 - Use `measure` to test whether His92 of chain B is bonded to its iron.
+
+## How to cite
+
+Pattofatto, L. (2026). *Prospector for PyMOL* [Computer software]. Zenodo.
+https://doi.org/10.5281/zenodo.24629810
+
+This worksheet is shared under CC BY 4.0: you may reuse and adapt it, with credit.
