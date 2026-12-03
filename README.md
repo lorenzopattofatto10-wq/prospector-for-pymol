@@ -1,6 +1,6 @@
 # Prospector for PyMOL
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24355535.svg)](https://doi.org/10.5281/zenodo.24355535)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24629810.svg)](https://doi.org/10.5281/zenodo.24629810)
 [![Contact](https://img.shields.io/badge/contact-lorepatto%40outlook.it-blue)](mailto:lorepatto@outlook.it)
 
 **Contact:** [lorepatto@outlook.it](mailto:lorepatto@outlook.it) - questions and feedback are welcome.
@@ -436,11 +436,11 @@ and is not made or endorsed by Schrödinger.
   CC BY 4.0 - see [LICENSE-docs.md](LICENSE-docs.md).
 
 You may use, change and share both freely, including in teaching and commercial
-work, as long as the licence notice (MIT) or credit (CC BY) stays with it. To cite Prospector, use the DOI [10.5281/zenodo.24355535](https://doi.org/10.5281/zenodo.24355535),
+work, as long as the licence notice (MIT) or credit (CC BY) stays with it. To cite Prospector, use the DOI [10.5281/zenodo.24629810](https://doi.org/10.5281/zenodo.24629810),
 which always leads to the latest version, for example:
 
 > Pattofatto, L. (2026). *Prospector for PyMOL* [Computer software]. Zenodo.
-> https://doi.org/10.5281/zenodo.24355535
+> https://doi.org/10.5281/zenodo.24629810
 
 Each version also has its own DOI, listed on the Zenodo page, for citing the exact
 version you used.

@@ -160,7 +160,7 @@ now be loaded by typing their number.
 # Software availability
 
 - **Source code and releases:** https://github.com/lorenzopattofatto10-wq/prospector-for-pymol
-- **Archive and DOI (all versions):** https://doi.org/10.5281/zenodo.24355535
+- **Archive and DOI (all versions):** https://doi.org/10.5281/zenodo.24629810
 - **Licence:** MIT (software); CC BY 4.0 (text, worksheets and figures)
 - **Requirements:** PyMOL 2 or later with Python 3; no further dependencies
 - **Teaching material:** `docs/worksheets/` in the repository (student sheet, teacher notes)

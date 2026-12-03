@@ -11,7 +11,7 @@ The written and graphical material in this repository is licensed under the
 
 You are free to share and adapt this material for any purpose, including
 commercially, as long as you give appropriate credit (for example: "Adapted
-from Prospector for PyMOL by Lorenzo Pattofatto, https://doi.org/10.5281/zenodo.24355535,
+from Prospector for PyMOL by Lorenzo Pattofatto, https://doi.org/10.5281/zenodo.24629810,
 CC BY 4.0"), link to the licence, and indicate if changes were made.
 
 Full licence text: https://creativecommons.org/licenses/by/4.0/legalcode
