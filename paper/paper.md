@@ -155,7 +155,10 @@ learn its syntax. It was developed step by step: each version was used in
 PyMOL, and what was confusing to a new user was changed. For example,
 distance measurement became a deliberate two-click mode after clicks started
 measurements by accident, and the choices offered for an ambiguous name can
-now be loaded by typing their number.
+now be loaded by typing their number. Early versions were also tried
+informally by a small number of students, and several researchers and
+educators in molecular visualisation gave feedback, which is guiding further
+development.
 
 # Software availability
 
@@ -167,13 +170,13 @@ now be loaded by typing their number.
 
 # AI usage disclosure
 
-The author conceived Prospector, defined its features and behaviour, tested
-every version in PyMOL and reported the problems found in use. The code, tests,
-documentation, teaching worksheet, figures and a first draft of this paper were
-produced by a generative AI model, Claude (Anthropic), working from the
-author's instructions. The author reviewed and edited all of this material,
-checked the results against PyMOL and the source databases, and takes full
-responsibility for the software and the paper.
+The author conceived Prospector, designed its features, behaviour and
+teaching approach, tested every version in PyMOL and decided what to change
+based on use and feedback. A generative AI coding assistant was used under the
+author's direction to help write the code, tests and documentation, and to
+help draft the worksheet, figures and this paper. The author reviewed and
+edited all of this material, checked the results against PyMOL and the source
+databases, and takes full responsibility for the software and the paper.
 
 # Acknowledgements
 
