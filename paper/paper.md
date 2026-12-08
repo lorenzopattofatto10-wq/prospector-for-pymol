@@ -117,7 +117,9 @@ assembly 1HHO`; the image was rendered in PyMOL.\label{fig:compare}](figure_comp
 
 Prospector is written in Python using only the standard library, so it
 installs through PyMOL's own Plugin Manager with no further dependencies; it
-is designed for both the open-source and the commercial PyMOL. A pure-Python core (database
+works with both the open-source and the commercial PyMOL built on PyQt5
+(builds that use PyQt6, such as some package-manager installations, are not
+yet supported). A pure-Python core (database
 clients, name resolution, ranking and caching) is kept separate from the
 PyMOL layer (43 commands, a background worker and a Qt panel;
 \autoref{fig:panel}). Network
