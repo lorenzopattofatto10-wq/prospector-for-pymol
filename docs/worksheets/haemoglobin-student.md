@@ -216,6 +216,6 @@ it used, so you can learn to write them yourself.
 ## How to cite
 
 Pattofatto, L. (2026). *Prospector for PyMOL* [Computer software]. Zenodo.
-https://doi.org/10.5281/zenodo.24629810
+https://doi.org/10.5281/zenodo.24355142
 
 This worksheet is shared under CC BY 4.0: you may reuse and adapt it, with credit.
