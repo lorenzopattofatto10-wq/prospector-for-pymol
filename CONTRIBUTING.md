@@ -8,7 +8,7 @@ especially valuable.
 
 Open an issue: https://github.com/lorenzopattofatto10-wq/prospector-for-pymol/issues
 
-Or write to lorepatto@outlook.it (see [CONTACT.md](CONTACT.md)).
+Or write to lorenzo.pattofatto@outlook.com (see [CONTACT.md](CONTACT.md)).
 
 Please include:
 

@@ -2,7 +2,7 @@
 
 Prospector for PyMOL is made by Lorenzo Pattofatto.
 
-**Email:** [lorepatto@outlook.it](mailto:lorepatto@outlook.it)
+**Email:** [lorenzo.pattofatto@outlook.com](mailto:lorenzo.pattofatto@outlook.com)
 
 Write for questions, feedback, ideas for teaching, or if you use Prospector
 in a class and would like to share how it went.

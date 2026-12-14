@@ -1,9 +1,9 @@
 # Prospector for PyMOL
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24355142.svg)](https://doi.org/10.5281/zenodo.24355142)
-[![Contact](https://img.shields.io/badge/contact-lorepatto%40outlook.it-blue)](mailto:lorepatto@outlook.it)
+[![Contact](https://img.shields.io/badge/contact-lorenzo.pattofatto%40outlook.com-blue)](mailto:lorenzo.pattofatto@outlook.com)
 
-**Contact:** [lorepatto@outlook.it](mailto:lorepatto@outlook.it) - questions and feedback are welcome.
+**Contact:** [lorenzo.pattofatto@outlook.com](mailto:lorenzo.pattofatto@outlook.com) - questions and feedback are welcome.
 
 A PyMOL plugin for working with protein structures - and small molecules - by name. You type what you
 want in plain words or short commands; Prospector finds the structure, shows
