@@ -5,6 +5,8 @@
 
 **Contact:** [lorenzo.pattofatto@outlook.com](mailto:lorenzo.pattofatto@outlook.com) - questions and feedback are welcome.
 
+**Demo video:** [watch a 3-minute narrated demo with haemoglobin on YouTube](https://youtu.be/Ip09gHW7WR8)
+
 A PyMOL plugin for working with protein structures - and small molecules - by name. You type what you
 want in plain words or short commands; Prospector finds the structure, shows
 it, and explains what is on screen and why.
