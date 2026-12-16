@@ -20,7 +20,7 @@
   ],
   "related_identifiers": [
     {
-      "identifier": "https://github.com/lorenzopattofatto10-wq/prospector-for-pymol",
+      "identifier": "https://github.com/lorenzopattofatto/prospector-for-pymol",
       "relation": "isSupplementTo",
       "scheme": "url"
     }

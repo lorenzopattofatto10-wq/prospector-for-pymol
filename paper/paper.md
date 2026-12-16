@@ -164,7 +164,7 @@ development.
 
 # Software availability
 
-- **Source code and releases:** https://github.com/lorenzopattofatto10-wq/prospector-for-pymol
+- **Source code and releases:** https://github.com/lorenzopattofatto/prospector-for-pymol
 - **Archive and DOI (all versions):** https://doi.org/10.5281/zenodo.24355142
 - **Licence:** MIT (software); CC BY 4.0 (text, worksheets and figures)
 - **Requirements:** PyMOL 2 or later with Python 3; no further dependencies

@@ -6,7 +6,7 @@ especially valuable.
 
 ## Report a problem or ask for help
 
-Open an issue: https://github.com/lorenzopattofatto10-wq/prospector-for-pymol/issues
+Open an issue: https://github.com/lorenzopattofatto/prospector-for-pymol/issues
 
 Or write to lorenzo.pattofatto@outlook.com (see [CONTACT.md](CONTACT.md)).
 

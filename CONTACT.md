@@ -8,6 +8,6 @@ Write for questions, feedback, ideas for teaching, or if you use Prospector
 in a class and would like to share how it went.
 
 To report a bug or ask for a feature, you can also
-[open an issue](https://github.com/lorenzopattofatto10-wq/prospector-for-pymol/issues),
+[open an issue](https://github.com/lorenzopattofatto/prospector-for-pymol/issues),
 so that others can see the answer too. See [CONTRIBUTING.md](CONTRIBUTING.md)
 for what to include.

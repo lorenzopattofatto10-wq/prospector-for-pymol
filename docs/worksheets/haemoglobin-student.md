@@ -7,7 +7,7 @@ binds, see how one changed amino acid causes sickle-cell anaemia, and compare
 haemoglobin without oxygen and with it.
 
 **You need:** PyMOL (open-source or Incentive) with Prospector 2.9.6 or later installed
-([download](https://github.com/lorenzopattofatto10-wq/prospector-for-pymol/releases/latest)),
+([download](https://github.com/lorenzopattofatto/prospector-for-pymol/releases/latest)),
 and an internet connection.
 
 **How it works:** type each command after `PyMOL>` in the command line and
